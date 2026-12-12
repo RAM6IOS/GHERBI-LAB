@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #0A1B6B;
+  --color-brand-turquoise: #00A9B5;
+  --color-brand-azure: #0F75BD;
+  --color-surface-ice: #F4F8FB;
+  --color-surface-mist: #EAF1F6;
+  --color-turquoise-tint: #E6F7F8;
+  --color-success: #0E7A5F;
+  --color-on-success: #FFFFFF;
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+
+  --color-light-primary: #000841;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #0A1B6B;
+  --color-light-on-primary-container: #DEE0FF;
+  --color-light-secondary: #006971;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #C9F9FF;
+  --color-light-on-secondary-container: #004F55;
+  --color-light-tertiary: #001123;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #002745;
+  --color-light-on-tertiary-container: #D0E4FF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #F4F8FB;
+  --color-light-on-background: #1B1B20;
+  --color-light-surface: #F4F8FB;
+  --color-light-surface-dim: #DBD9E0;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #EAF1F6;
+  --color-light-surface-container: #E2EBF2;
+  --color-light-surface-container-high: #D8E3EC;
+  --color-light-surface-container-highest: #CEDCE7;
+  --color-light-on-surface: #1B1B20;
+  --color-light-surface-variant: #E2E1EF;
+  --color-light-on-surface-variant: #454651;
+  --color-light-outline: #767682;
+  --color-light-outline-variant: #C6C5D3;
+
+  --font-display: "Red Hat Text", "Noto Sans Arabic", sans-serif;
+  --font-headline: "Red Hat Text", "Noto Sans Arabic", sans-serif;
+  --font-title: "Red Hat Text", "Noto Sans Arabic", sans-serif;
+  --font-body: "Radio Canada Big", "Noto Sans Arabic", sans-serif;
+  --font-label: "Red Hat Text", "Noto Sans Arabic", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

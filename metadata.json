@@ -1,0 +1,6 @@
+{
+  "name": "GHERBI LAB",
+  "description": "Laboratoire d'Analyses Médicales à Blida — Biologie médicale, 11 spécialités cliniques, prélèvement à domicile et portail résultats patients.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

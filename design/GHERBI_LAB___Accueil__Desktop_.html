@@ -1,0 +1,839 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GHERBI LAB — Laboratoire d&#39;Analyses Médicales à Blida</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="333510d7be389717===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#0A1B6B',
+        'brand-turquoise': '#00A9B5',
+        'brand-azure': '#0F75BD',
+        'surface-ice': '#F4F8FB',
+        'surface-mist': '#EAF1F6',
+        'turquoise-tint': '#E6F7F8',
+        'success': '#0E7A5F',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#000841',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0A1B6B',
+        'light-on-primary-container': '#DEE0FF',
+        'light-secondary': '#006971',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C9F9FF',
+        'light-on-secondary-container': '#004F55',
+        'light-tertiary': '#001123',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#002745',
+        'light-on-tertiary-container': '#D0E4FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F4F8FB',
+        'light-on-background': '#1B1B20',
+        'light-surface': '#F4F8FB',
+        'light-surface-dim': '#DBD9E0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EAF1F6',
+        'light-surface-container': '#E2EBF2',
+        'light-surface-container-high': '#D8E3EC',
+        'light-surface-container-highest': '#CEDCE7',
+        'light-on-surface': '#1B1B20',
+        'light-surface-variant': '#E2E1EF',
+        'light-on-surface-variant': '#454651',
+        'light-outline': '#767682',
+        'light-outline-variant': '#C6C5D3',
+        'light-inverse-surface': '#303036',
+        'light-inverse-on-surface': '#F2EFF7',
+        'light-inverse-primary': '#BBC3FF',
+        'dark-primary': '#BBC3FF',
+        'dark-on-primary': '#192876',
+        'dark-primary-container': '#0A1B6B',
+        'dark-on-primary-container': '#DEE0FF',
+        'dark-secondary': '#58D8E4',
+        'dark-on-secondary': '#00363B',
+        'dark-secondary-container': '#00A9B5',
+        'dark-on-secondary-container': '#00373B',
+        'dark-tertiary': '#9CCAFF',
+        'dark-on-tertiary': '#003257',
+        'dark-tertiary-container': '#002745',
+        'dark-on-tertiary-container': '#D0E4FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131318',
+        'dark-on-background': '#E4E1E9',
+        'dark-surface': '#131318',
+        'dark-surface-dim': '#131318',
+        'dark-surface-bright': '#39393E',
+        'dark-surface-container-lowest': '#0D0E13',
+        'dark-surface-container-low': '#1B1B20',
+        'dark-surface-container': '#1F1F24',
+        'dark-surface-container-high': '#29292F',
+        'dark-surface-container-highest': '#34343A',
+        'dark-on-surface': '#E4E1E9',
+        'dark-surface-variant': '#454651',
+        'dark-on-surface-variant': '#C6C5D3',
+        'dark-outline': '#90909C',
+        'dark-outline-variant': '#454651',
+        'dark-inverse-surface': '#E4E1E9',
+        'dark-inverse-on-surface': '#303036',
+        'dark-inverse-primary': '#4B58A7',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Red Hat Text"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@500;600;700&amp;family=Radio+Canada+Big:wght@400;500;600&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Utility Bar -->
+    <div class="hidden md:block bg-brand-navy text-light-on-primary py-2 px-gutter-xl">
+      <div class="max-w-[1240px] mx-auto flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-lg">
+          <span class="inline-flex items-center gap-gutter-xs font-body text-body-sm">
+            <span class="material-symbols-outlined text-[16px] text-brand-turquoise" aria-hidden="true">location_on</span>
+            <span data-i18n="topbar_address">Cité Naimi N°9, Zabana, Blida</span>
+          </span>
+          <span class="inline-flex items-center gap-gutter-xs font-mono text-mono-md">
+            <span class="material-symbols-outlined text-[16px] text-brand-turquoise" aria-hidden="true">call</span>
+            <span>+213 (0) 25 XX XX XX</span>
+          </span>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <span class="inline-flex items-center gap-gutter-xs font-body text-body-sm">
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Ouvert" class="inline-block w-2 h-2 rounded-full bg-brand-turquoise"></span>
+            <span data-i18n="topbar_hours">Sam – Jeu : 07h30 – 18h00</span>
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant/60 px-gutter-md lg:px-gutter-xl">
+      <div class="max-w-[1240px] mx-auto h-20 flex items-center justify-between gap-gutter-md lg:gap-gutter-lg">
+        <a href="#accueil" class="flex items-center gap-gutter-md shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDWs33HfO0N90y2pnTbJuMSYQJvZhYNo5OPm-Y6DYTz6ksl3EPq4208doG4y2TQbr1d4qFuSpLssVi97fRGF8tD3h5QeAC4ifJe8N73WbMrmGhelHz2fZyYB6uIgRplHWLx53bA_Is1Y1lP0wRLVgkBRJj_5p4eJl_2f-dgHCJrmoga2V27KL3F_g9Vb7esx8tgzy-6lGGtZJ9hNf2ap0V8438eKVa3wEZW3q0AfXFwyWsexqc-lVC4hxA" alt="Logo GHERBI LAB" class="h-12 w-12 object-contain" data-stitch-original-src="762da23406fba595===../../uploads/download-d00550.png">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-brand-navy tracking-tight" data-design-text-token="title-md">GHERBI LAB</span>
+            <span class="hidden sm:inline font-label text-label-sm text-light-secondary" data-design-text-token="label-sm" data-i18n="brand_sub">Laboratoire d&#39;Analyses Médicales</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigation principale" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#accueil" class="font-label text-label-lg text-brand-navy hover:text-light-secondary transition-colors duration-state-change" data-i18n="nav_home">Accueil</a>
+          <a href="#analyses" class="font-label text-label-lg text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change" data-i18n="nav_services">Nos Analyses</a>
+          <a href="#prelevement-domicile" class="font-label text-label-lg text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change" data-i18n="nav_home_collection">Prélèvement à domicile</a>
+          <a href="#pourquoi-nous" class="font-label text-label-lg text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change" data-i18n="nav_about">Le Laboratoire</a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change" data-i18n="nav_contact">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <!-- Language Switcher -->
+          <div class="inline-flex items-center bg-light-surface-container-low rounded-full p-1 border border-light-outline-variant/50" role="group" aria-label="Langue">
+            <button type="button" onclick="setLang(&#39;fr&#39;)" data-lang-btn="fr" class="px-2.5 py-1 rounded-full font-label text-label-sm bg-light-primary-container text-light-on-primary transition-colors duration-state-change">FR</button>
+            <button type="button" onclick="setLang(&#39;ar&#39;)" data-lang-btn="ar" class="px-2.5 py-1 rounded-full font-label text-label-sm text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change">AR</button>
+            <button type="button" onclick="setLang(&#39;en&#39;)" data-lang-btn="en" class="px-2.5 py-1 rounded-full font-label text-label-sm text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change">EN</button>
+          </div>
+
+          <!-- COMPONENT: button-with-icon -->
+          <a href="#resultats" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-md bg-light-primary-container text-light-on-primary font-label text-label-lg hover:bg-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-turquoise transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">lock</span>
+            <span data-design-text-token="label-lg" data-i18n="cta_results_short">Résultats en ligne</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Section -->
+      <section id="accueil" class="relative bg-light-surface py-section-sm lg:py-section-lg px-gutter-md lg:px-gutter-xl overflow-hidden">
+        <div class="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">biotech</span>
+              <span data-design-text-token="label-md" data-i18n="hero_badge">Blida • Biologie Médicale</span>
+            </span>
+
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-brand-navy text-balance" data-design-text-token="display-lg" data-i18n="hero_title">
+              La précision biologique au service de votre santé à Blida
+            </h1>
+
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg" data-i18n="hero_desc">
+              GHERBI LAB vous accueille à Zabana pour vos analyses médicales courantes et spécialisées, avec un parcours patient fluide, un service de prélèvement à domicile et un accès sécurisé à vos résultats en ligne.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-primary -->
+              <a href="#resultats" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-primary-container text-light-on-primary font-label text-label-lg hover:bg-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-turquoise transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">open_in_new</span>
+                <span data-design-text-token="label-lg" data-i18n="hero_cta_results">Accéder aux résultats en ligne</span>
+              </a>
+
+              <!-- COMPONENT: button-tertiary -->
+              <a href="#analyses" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container-lowest text-brand-navy border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-turquoise transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" data-i18n="hero_cta_services">Découvrir nos analyses</span>
+              </a>
+            </div>
+
+            <!-- Quick Patient Info Strip -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-lg pt-gutter-md border-t border-light-outline-variant/60 w-full">
+              <div class="flex flex-col gap-1">
+                <span class="font-headline text-headline-sm text-brand-navy tabular-nums" data-design-text-token="headline-sm">11</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-i18n="stat_specialties">Pôles d&#39;analyses médicales</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-headline text-headline-sm text-light-secondary" data-design-text-token="headline-sm" data-i18n="stat_home_title">À domicile</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-i18n="stat_home_sub">Prélèvements sur Blida</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-headline text-headline-sm text-brand-navy" data-design-text-token="headline-sm" data-i18n="stat_portal_title">24h / 24</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-i18n="stat_portal_sub">Portail résultats sécurisé</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 relative">
+            <div class="rounded-xl overflow-hidden border border-light-outline-variant/60 shadow-md bg-light-surface-container-lowest">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0hEk96rP50nlTL9Lr5pYwrqkJwV1MEivRP6ibNKtYgk2yma34fUfI9_0__Qvsl-h0N_8KgaAAR3wWl6fT350uxB2J3lD0z8n1dan7zdqy3SRBrfuz64ZnWv8ov5dK6h3eqj-VLbXxCgmebY7YZGh8qgaASCdHxF6bEQhUnNU3srnx1gMNhzPe4sLbnVWMTlA_GGkRv8zmfoScgMhP7B3_YVOh4eubU52swBKKD2r4ToRJKza-qX_1ytfW" alt="Laboratoire d&#39;analyses médicales GHERBI LAB à Blida" class="w-full h-[320px] lg:h-[460px] object-cover" data-stitch-original-src="6dfd49fa7ec7eaa7===../../images/hero_lab_interior.jpg">
+            </div>
+            <!-- Floating Info Card -->
+            <div class="hidden lg:flex absolute -bottom-5 -left-5 bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/70 p-gutter-md shadow-md items-center gap-gutter-md max-w-xs">
+              <div class="w-11 h-11 rounded-md bg-turquoise-tint text-light-secondary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">home_health</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-headline text-label-lg text-brand-navy" data-design-text-token="label-lg" data-i18n="float_title">Prélèvement à domicile</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-i18n="float_sub">Intervention rapide sur rendez-vous</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Patient Results Access Gateway -->
+      <section id="resultats" class="px-gutter-md lg:px-gutter-xl py-gutter-xl bg-light-surface-container-low border-y border-light-outline-variant/50">
+        <div class="max-w-[1240px] mx-auto bg-light-primary-container text-light-on-primary rounded-xl p-gutter-lg lg:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+          <div class="lg:col-span-8 flex flex-col sm:flex-row items-start gap-gutter-md lg:gap-gutter-lg">
+            <div class="w-14 h-14 rounded-lg bg-brand-turquoise/20 text-brand-turquoise flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[28px]" aria-hidden="true">verified_user</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-md text-light-on-primary" data-design-text-token="headline-md" data-i18n="portal_title">
+                Espace Résultats Patients
+              </h2>
+              <p class="font-body text-body-md text-light-on-primary-container max-w-prose" data-design-text-token="body-md" data-i18n="portal_desc">
+                Consultez et téléchargez vos comptes rendus d&#39;analyses en toute confidentialité via notre plateforme sécurisée dédiée. Aucune donnée médicale n&#39;est stockée sur ce site vitrine.
+              </p>
+            </div>
+          </div>
+          <div class="lg:col-span-4 flex lg:justify-end">
+            <a href="https://resultats.gherbilab.dz" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-secondary text-light-on-secondary font-label text-label-lg hover:bg-brand-azure transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" data-i18n="portal_btn">Ouvrir le portail sécurisé</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Laboratory Specialties (11 Categories) -->
+      <section id="analyses" class="py-section-sm lg:py-section-lg px-gutter-md lg:px-gutter-xl bg-light-surface">
+        <div class="max-w-[1240px] mx-auto flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md" data-i18n="spec_eyebrow">Départements cliniques</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-brand-navy" data-design-text-token="headline-lg" data-i18n="spec_title">Nos spécialités d&#39;analyses médicales</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md" data-i18n="spec_desc">
+                Une prise en charge structurée couvrant les bilans de routine comme les explorations biologiques spécialisées.
+              </p>
+            </div>
+            <span class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-light-surface-container-low text-brand-navy font-label text-label-md border border-light-outline-variant/60 w-fit">
+              <span class="tabular-nums">11</span>
+              <span data-i18n="spec_count">spécialités disponibles</span>
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- 1. Biochimie -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-lg shadow-sm flex flex-col gap-gutter-md h-full">
+              <header class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-turquoise-tint text-light-secondary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">science</span>
+                </div>
+                <h3 class="font-headline text-title-md text-brand-navy" data-design-text-token="title-md">Biochimie</h3>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Bilans rénaux, hépatiques, lipidiques, ionogrammes et suivi glycémique.</p>
+            </article>
+
+            <!-- 2. Hématologie -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-lg shadow-sm flex flex-col gap-gutter-md h-full">
+              <header class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-turquoise-tint text-light-secondary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">water_drop</span>
+                </div>
+                <h3 class="font-headline text-title-md text-brand-navy" data-design-text-token="title-md">Hématologie</h3>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Numération formule sanguine (NFS), frottis sanguins et bilans d&#39;anémie.</p>
+            </article>
+
+            <!-- 3. Hémostase -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-lg shadow-sm flex flex-col gap-gutter-md h-full">
+              <header class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-turquoise-tint text-light-secondary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">clinical_notes</span>
+                </div>
+                <h3 class="font-headline text-title-md text-brand-navy" data-design-text-token="title-md">Hémostase</h3>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Exploration de la coagulation (TP, TCA, INR, fibrinogène, D-dimères).</p>
+            </article>
+
+            <!-- 4. Hormonologie -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-lg shadow-sm flex flex-col gap-gutter-md h-full">
+              <header class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-turquoise-tint text-light-secondary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">labs</span>
+                </div>
+                <h3 class="font-headline text-title-md text-brand-navy" data-design-text-token="title-md">Hormonologie</h3>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Bilans thyroïdiens, fertilité, axes endocriniens et suivi de grossesse.</p>
+            </article>
+
+            <!-- 5. Immunologie -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-lg shadow-sm flex flex-col gap-gutter-md h-full">
+              <header class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-turquoise-tint text-light-secondary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shield</span>
+                </div>
+                <h3 class="font-headline text-title-md text-brand-navy" data-design-text-token="title-md">Immunologie</h3>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Recherche d&#39;auto-anticorps, bilans allergologiques et profils immunitaires.</p>
+            </article>
+
+            <!-- 6. Bactériologie -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-lg shadow-sm flex flex-col gap-gutter-md h-full">
+              <header class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-turquoise-tint text-light-secondary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">biotech</span>
+                </div>
+                <h3 class="font-headline text-title-md text-brand-navy" data-design-text-token="title-md">Bactériologie</h3>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">ECBU, prélèvements microbiologiques, cultures et antibiogrammes.</p>
+            </article>
+
+            <!-- 7. Parasitologie -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-lg shadow-sm flex flex-col gap-gutter-md h-full">
+              <header class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-turquoise-tint text-light-secondary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">bug_report</span>
+                </div>
+                <h3 class="font-headline text-title-md text-brand-navy" data-design-text-token="title-md">Parasitologie</h3>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Examens parasitologiques directs et recherches mycologiques ciblées.</p>
+            </article>
+
+            <!-- 8. Sérologie -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-lg shadow-sm flex flex-col gap-gutter-md h-full">
+              <header class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-turquoise-tint text-light-secondary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">vaccines</span>
+                </div>
+                <h3 class="font-headline text-title-md text-brand-navy" data-design-text-token="title-md">Sérologie</h3>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dépistages infectieux, sérologies virales, bactériennes et suivi vaccinal.</p>
+            </article>
+
+            <!-- 9. Biologie moléculaire -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-lg shadow-sm flex flex-col gap-gutter-md h-full">
+              <header class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-turquoise-tint text-light-secondary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">genetics</span>
+                </div>
+                <h3 class="font-headline text-title-md text-brand-navy" data-design-text-token="title-md">Biologie moléculaire</h3>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Détection et quantification par techniques d&#39;amplification génique (PCR).</p>
+            </article>
+
+            <!-- 10. Marqueurs tumoraux -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-lg shadow-sm flex flex-col gap-gutter-md h-full">
+              <header class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-turquoise-tint text-light-secondary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">health_and_safety</span>
+                </div>
+                <h3 class="font-headline text-title-md text-brand-navy" data-design-text-token="title-md">Marqueurs tumoraux</h3>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dosages spécialisés d&#39;aide au suivi clinique sur prescription médicale.</p>
+            </article>
+
+            <!-- 11. Dosages vitaminiques -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-lg shadow-sm flex flex-col gap-gutter-md h-full">
+              <header class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded-md bg-turquoise-tint text-light-secondary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">medication</span>
+                </div>
+                <h3 class="font-headline text-title-md text-brand-navy" data-design-text-token="title-md">Dosages vitaminiques</h3>
+              </header>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Évaluation des réserves en vitamine D, B12, folates et oligo-éléments.</p>
+            </article>
+
+            <!-- Patient Guide Card -->
+            <a href="#contact" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-low rounded-lg border border-light-outline-variant/70 p-gutter-lg hover:border-brand-turquoise transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-headline text-title-md text-brand-navy group-hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="title-md" data-i18n="spec_help_title">Une question sur un bilan ?</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-i18n="spec_help_desc">Conditions de jeûne, délais ou préparation : contactez notre accueil.</p>
+              </div>
+              <span class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-secondary">
+                <span data-i18n="spec_help_cta">Nous contacter</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose GHERBI LAB -->
+      <section id="pourquoi-nous" class="py-section-sm lg:py-section-lg px-gutter-md lg:px-gutter-xl bg-light-surface-container-lowest border-y border-light-outline-variant/50">
+        <div class="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5">
+            <div class="rounded-xl overflow-hidden border border-light-outline-variant/60 shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDwJjKolydzpHAflFriIJ8IlHLywdIvnapc4WMkpcEGcAKS1Tyj6gJiL2InU8EHPtvCNEcVdAPQG3n7dHi-XbOW8Td0Wfic9RdEym2s-lXeSJwlV6beZlaQxPqe3pJlA2BMzZiq2yaAB7SB77hGhRL18tsJgSrrrjNIhm5l-ATMlZfLj2UZ-AZ6Vs4nXa6d-iTdEISix52PQlYRuFk8gYYK5GLxS84YxsQTRwnUsVm5srOodKwII25PCQ2NH3VfJid9hQ" alt="Paillasse analytique et précision biologique chez GHERBI LAB" class="w-full h-[300px] lg:h-[420px] object-cover" data-stitch-original-src="894c29eba4262eb1===../../images/clinical_precision_bench.jpg">
+            </div>
+          </div>
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md" data-i18n="why_eyebrow">Engagement clinique</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-brand-navy" data-design-text-token="headline-lg" data-i18n="why_title">Pourquoi choisir GHERBI LAB ?</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md" data-i18n="why_desc">
+                Chaque prélèvement est traité selon des protocoles analytiques rigoureux, avec une attention constante portée au confort du patient et à la clarté de l&#39;information médicale.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+              <div class="p-gutter-md rounded-lg bg-light-surface border border-light-outline-variant/50 flex flex-col gap-gutter-xs">
+                <span class="material-symbols-outlined text-[24px] text-light-secondary" aria-hidden="true">verified_user</span>
+                <h3 class="font-headline text-title-md text-brand-navy" data-design-text-token="title-md" data-i18n="why_1_t">Rigueur &amp; fiabilité</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-i18n="why_1_d">Validation biologique attentive et traçabilité complète de chaque échantillon.</p>
+              </div>
+              <div class="p-gutter-md rounded-lg bg-light-surface border border-light-outline-variant/50 flex flex-col gap-gutter-xs">
+                <span class="material-symbols-outlined text-[24px] text-light-secondary" aria-hidden="true">lock</span>
+                <h3 class="font-headline text-title-md text-brand-navy" data-design-text-token="title-md" data-i18n="why_2_t">Résultats confidentiels</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-i18n="why_2_d">Accès direct à votre espace sécurisé dès la validation de votre dossier.</p>
+              </div>
+              <div class="p-gutter-md rounded-lg bg-light-surface border border-light-outline-variant/50 flex flex-col gap-gutter-xs">
+                <span class="material-symbols-outlined text-[24px] text-light-secondary" aria-hidden="true">home_health</span>
+                <h3 class="font-headline text-title-md text-brand-navy" data-design-text-token="title-md" data-i18n="why_3_t">Proximité à Blida</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-i18n="why_3_d">Situé à Cité Naimi, Zabana, avec possibilité de prélèvement à domicile.</p>
+              </div>
+              <div class="p-gutter-md rounded-lg bg-light-surface border border-light-outline-variant/50 flex flex-col gap-gutter-xs">
+                <span class="material-symbols-outlined text-[24px] text-light-secondary" aria-hidden="true">biotech</span>
+                <h3 class="font-headline text-title-md text-brand-navy" data-design-text-token="title-md" data-i18n="why_4_t">Large spectre d&#39;analyses</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-i18n="why_4_d">11 spécialités réunies au sein d&#39;un même plateau technique.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Home Sample Collection Section -->
+      <section id="prelevement-domicile" class="py-section-sm lg:py-section-lg px-gutter-md lg:px-gutter-xl bg-light-surface-container-low">
+        <div class="max-w-[1240px] mx-auto bg-light-surface-container-lowest rounded-xl border border-light-outline-variant/60 p-gutter-lg lg:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center shadow-sm">
+          <div class="lg:col-span-6 flex flex-col items-start gap-gutter-md">
+            <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md" data-i18n="home_eyebrow">Service Patient</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-brand-navy" data-design-text-token="headline-lg" data-i18n="home_title">Prélèvement à domicile sur Blida</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md" data-i18n="home_desc">
+              Pour les personnes à mobilité réduite, les nourrissons, les patients convalescents ou par simple confort, notre équipe assure vos prélèvements à domicile dans le respect strict des conditions d&#39;asepsie et de transport.
+            </p>
+            <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface">
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-secondary shrink-0" aria-hidden="true">schedule</span>
+                <span data-i18n="home_li1">Créneaux matinaux adaptés aux bilans à jeun</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-secondary shrink-0" aria-hidden="true">lock</span>
+                <span data-i18n="home_li2">Récupération des résultats en ligne ou au laboratoire</span>
+              </li>
+            </ul>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md lg:px-gutter-lg py-3 rounded-md bg-light-secondary text-light-on-secondary font-label text-label-md lg:text-label-lg hover:bg-light-on-secondary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">call</span>
+                <span data-design-text-token="label-lg" data-i18n="home_cta">Demander un prélèvement à domicile</span>
+              </a>
+            </div>
+          </div>
+          <div class="lg:col-span-6">
+            <div class="rounded-lg overflow-hidden border border-light-outline-variant/50">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCvYKZ_-Kn68s924fou2-bn6EK-MKimmHViPLuMQSqszeb6pu8dEu5huOkkSr3LOPz2bovE5IUBlaAPknmIcdhKZVnmS7XyomlwegQ_eLraIKdvjSVy2CfQKN2kHXyftvA95HGqH_iNgzAogBjuM8uJdtJCPKx7MBfci9pbv7-Wd4rqMyprtd1sdsE0a7xUz8EdUgEeQHvKNUyyNZE2WvbUbKVtUayLpzFhtp_9-9qlf1F86WUD3wHqbEyZaDe303Q" alt="Service de prélèvement sanguin à domicile à Blida" class="w-full h-[280px] lg:h-[360px] object-cover" data-stitch-original-src="fde222b83776821a===../../images/home_sample_collection.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact & Location Section -->
+      <section id="contact" class="py-section-sm lg:py-section-lg px-gutter-md lg:px-gutter-xl bg-light-surface">
+        <div class="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+          <div class="lg:col-span-5 flex flex-col justify-between gap-gutter-lg bg-light-surface-container-lowest rounded-xl border border-light-outline-variant/60 p-gutter-lg lg:p-gutter-xl shadow-sm">
+            <div class="flex flex-col gap-gutter-md">
+              <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md" data-i18n="contact_eyebrow">Informations pratiques</span>
+              <h2 class="font-headline text-headline-md text-brand-navy" data-design-text-token="headline-md" data-i18n="contact_title">Nous trouver à Blida</h2>
+
+              <div class="flex flex-col gap-gutter-md pt-gutter-sm">
+                <div class="flex items-start gap-gutter-md">
+                  <span class="material-symbols-outlined text-[22px] text-light-secondary mt-0.5 shrink-0" aria-hidden="true">location_on</span>
+                  <div class="flex flex-col">
+                    <span class="font-label text-label-md text-brand-navy" data-i18n="contact_addr_lbl">Adresse</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant">Cité Naimi N°9, Zabana, Blida, Algérie</span>
+                  </div>
+                </div>
+                <div class="flex items-start gap-gutter-md">
+                  <span class="material-symbols-outlined text-[22px] text-light-secondary mt-0.5 shrink-0" aria-hidden="true">call</span>
+                  <div class="flex flex-col">
+                    <span class="font-label text-label-md text-brand-navy" data-i18n="contact_phone_lbl">Téléphone</span>
+                    <span class="font-mono text-mono-md text-light-on-surface-variant">+213 (0) 25 XX XX XX / +213 (0) 5XX XX XX XX</span>
+                  </div>
+                </div>
+                <div class="flex items-start gap-gutter-md">
+                  <span class="material-symbols-outlined text-[22px] text-light-secondary mt-0.5 shrink-0" aria-hidden="true">mail</span>
+                  <div class="flex flex-col">
+                    <span class="font-label text-label-md text-brand-navy">Email</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant">contact@gherbilab.dz</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-gutter-sm pt-gutter-md border-t border-light-surface-container-low">
+              <a href="https://wa.me/213500000000" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-md bg-success text-on-success font-label text-label-md hover:opacity-90 transition-opacity duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                <span>WhatsApp</span>
+              </a>
+              <a href="tel:+21325000000" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-md bg-light-surface-container-low text-brand-navy font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+                <span data-i18n="contact_call_btn">Appeler</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Embedded Map Card (Interactive Visual Representation of Zabana, Blida) -->
+          <div class="lg:col-span-7 bg-light-surface-container-low rounded-xl border border-light-outline-variant/60 overflow-hidden relative min-h-[280px] lg:min-h-[360px] flex items-center justify-center">
+            <svg viewBox="0 0 800 420" class="w-full h-full object-cover" aria-hidden="true">
+              <rect width="800" height="420" fill="#EAF1F6"></rect>
+              <path d="M0 120 L800 95" stroke="#FFFFFF" stroke-width="14"></path>
+              <path d="M0 280 L800 305" stroke="#FFFFFF" stroke-width="10"></path>
+              <path d="M180 0 L210 420" stroke="#FFFFFF" stroke-width="12"></path>
+              <path d="M520 0 L490 420" stroke="#FFFFFF" stroke-width="14"></path>
+              <path d="M350 110 L365 290" stroke="#D8E3EC" stroke-width="8"></path>
+              <rect x="230" y="140" width="100" height="65" rx="8" fill="#D8E3EC"></rect>
+              <rect x="385" y="135" width="90" height="75" rx="8" fill="#D8E3EC"></rect>
+              <rect x="230" y="220" width="110" height="50" rx="8" fill="#D8E3EC"></rect>
+            </svg>
+            <div class="absolute inset-0 flex flex-col items-center justify-center p-gutter-md pointer-events-none">
+              <div class="bg-brand-navy text-light-on-primary px-4 py-2 rounded-full shadow-md flex items-center gap-gutter-xs pointer-events-auto">
+                <span class="material-symbols-outlined text-[20px] text-brand-turquoise shrink-0" aria-hidden="true">location_on</span>
+                <span class="font-label text-label-md">GHERBI LAB — Cité Naimi N°9, Zabana, Blida</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-navy text-light-on-primary py-section-sm px-gutter-md lg:px-gutter-xl">
+      <div class="max-w-[1240px] mx-auto flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg pb-gutter-lg border-b border-light-on-primary/15">
+          <div class="flex items-center gap-gutter-md">
+            <div class="bg-light-surface-container-lowest p-1.5 rounded-md shrink-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDWs33HfO0N90y2pnTbJuMSYQJvZhYNo5OPm-Y6DYTz6ksl3EPq4208doG4y2TQbr1d4qFuSpLssVi97fRGF8tD3h5QeAC4ifJe8N73WbMrmGhelHz2fZyYB6uIgRplHWLx53bA_Is1Y1lP0wRLVgkBRJj_5p4eJl_2f-dgHCJrmoga2V27KL3F_g9Vb7esx8tgzy-6lGGtZJ9hNf2ap0V8438eKVa3wEZW3q0AfXFwyWsexqc-lVC4hxA" alt="GHERBI LAB" class="h-10 w-10 object-contain" data-stitch-original-src="762da23406fba595===../../uploads/download-d00550.png">
+            </div>
+            <div class="flex flex-col">
+              <span class="font-headline text-title-md text-light-on-primary">GHERBI LAB</span>
+              <span class="font-body text-body-sm text-light-on-primary-container" data-i18n="footer_sub">Laboratoire d&#39;Analyses Médicales • Zabana, Blida</span>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-md lg:gap-gutter-lg font-label text-label-md">
+            <a href="#analyses" class="text-light-on-primary-container hover:text-light-on-primary transition-colors" data-i18n="nav_services">Nos Analyses</a>
+            <a href="#resultats" class="text-light-on-primary-container hover:text-light-on-primary transition-colors" data-i18n="cta_results_short">Résultats en ligne</a>
+            <a href="#prelevement-domicile" class="text-light-on-primary-container hover:text-light-on-primary transition-colors" data-i18n="nav_home_collection">Prélèvement à domicile</a>
+            <a href="#contact" class="text-light-on-primary-container hover:text-light-on-primary transition-colors" data-i18n="nav_contact">Contact</a>
+          </div>
+        </div>
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm font-body text-body-sm text-light-on-primary-container">
+          <span>© 2026 GHERBI LAB — Blida, Algérie.</span>
+          <span data-i18n="footer_note">Site d&#39;information patient • Accès résultats via plateforme sécurisée externe</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    const translations = {
+      fr: {
+        topbar_address: "Cité Naimi N°9, Zabana, Blida",
+        topbar_hours: "Sam – Jeu : 07h30 – 18h00",
+        brand_sub: "Laboratoire d'Analyses Médicales",
+        nav_home: "Accueil",
+        nav_services: "Nos Analyses",
+        nav_home_collection: "Prélèvement à domicile",
+        nav_about: "Le Laboratoire",
+        nav_contact: "Contact",
+        cta_results_short: "Résultats en ligne",
+        hero_badge: "Blida • Biologie Médicale",
+        hero_title: "La précision biologique au service de votre santé à Blida",
+        hero_desc: "GHERBI LAB vous accueille à Zabana pour vos analyses médicales courantes et spécialisées, avec un parcours patient fluide, un service de prélèvement à domicile et un accès sécurisé à vos résultats en ligne.",
+        hero_cta_results: "Accéder aux résultats en ligne",
+        hero_cta_services: "Découvrir nos analyses",
+        stat_specialties: "Pôles d'analyses médicales",
+        stat_home_title: "À domicile",
+        stat_home_sub: "Prélèvements sur Blida",
+        stat_portal_title: "24h / 24",
+        stat_portal_sub: "Portail résultats sécurisé",
+        float_title: "Prélèvement à domicile",
+        float_sub: "Intervention rapide sur rendez-vous",
+        portal_title: "Espace Résultats Patients",
+        portal_desc: "Consultez et téléchargez vos comptes rendus d'analyses en toute confidentialité via notre plateforme sécurisée dédiée. Aucune donnée médicale n'est stockée sur ce site vitrine.",
+        portal_btn: "Ouvrir le portail sécurisé",
+        spec_eyebrow: "Départements cliniques",
+        spec_title: "Nos spécialités d'analyses médicales",
+        spec_desc: "Une prise en charge structurée couvrant les bilans de routine comme les explorations biologiques spécialisées.",
+        spec_count: "spécialités disponibles",
+        spec_help_title: "Une question sur un bilan ?",
+        spec_help_desc: "Conditions de jeûne, délais ou préparation : contactez notre accueil.",
+        spec_help_cta: "Nous contacter",
+        why_eyebrow: "Engagement clinique",
+        why_title: "Pourquoi choisir GHERBI LAB ?",
+        why_desc: "Chaque prélèvement est traité selon des protocoles analytiques rigoureux, avec une attention constante portée au confort du patient et à la clarté de l'information médicale.",
+        why_1_t: "Rigueur & fiabilité",
+        why_1_d: "Validation biologique attentive et traçabilité complète de chaque échantillon.",
+        why_2_t: "Résultats confidentiels",
+        why_2_d: "Accès direct à votre espace sécurisé dès la validation de votre dossier.",
+        why_3_t: "Proximité à Blida",
+        why_3_d: "Situé à Cité Naimi, Zabana, avec possibilité de prélèvement à domicile.",
+        why_4_t: "Large spectre d'analyses",
+        why_4_d: "11 spécialités réunies au sein d'un même plateau technique.",
+        home_eyebrow: "Service Patient",
+        home_title: "Prélèvement à domicile sur Blida",
+        home_desc: "Pour les personnes à mobilité réduite, les nourrissons, les patients convalescents ou par simple confort, notre équipe assure vos prélèvements à domicile dans le respect strict des conditions d'asepsie et de transport.",
+        home_li1: "Créneaux matinaux adaptés aux bilans à jeun",
+        home_li2: "Récupération des résultats en ligne ou au laboratoire",
+        home_cta: "Demander un prélèvement à domicile",
+        contact_eyebrow: "Informations pratiques",
+        contact_title: "Nous trouver à Blida",
+        contact_addr_lbl: "Adresse",
+        contact_phone_lbl: "Téléphone",
+        contact_call_btn: "Appeler",
+        footer_sub: "Laboratoire d'Analyses Médicales • Zabana, Blida",
+        footer_note: "Site d'information patient • Accès résultats via plateforme sécurisée externe"
+      },
+      ar: {
+        topbar_address: "حي النعيمي رقم 9، زبانة، البليدة",
+        topbar_hours: "السبت – الخميس : 07:30 – 18:00",
+        brand_sub: "مخبر التحاليل الطبية",
+        nav_home: "الرئيسية",
+        nav_services: "التحاليل الطبية",
+        nav_home_collection: "السحب المنزلي",
+        nav_about: "عن المخبر",
+        nav_contact: "اتصل بنا",
+        cta_results_short: "النتائج عبر الإنترنت",
+        hero_badge: "البليدة • البيولوجيا الطبية",
+        hero_title: "دقة التحاليل الطبية في خدمة صحتكم بالبليدة",
+        hero_desc: "يرحب بكم مخبر غربي للتحاليل الطبية في زبانة لإجراء مختلف التحاليل الروتينية والمتخصصة، مع خدمة السحب المنزلي والاطلاع الآمن على نتائجكم عبر الإنترنت.",
+        hero_cta_results: "الاطلاع على النتائج عبر الإنترنت",
+        hero_cta_services: "استكشاف التحاليل الطبية",
+        stat_specialties: "تخصصات مخبرية",
+        stat_home_title: "في المنزل",
+        stat_home_sub: "سحب العينات بالبليدة",
+        stat_portal_title: "24 / 24",
+        stat_portal_sub: "بوابة نتائج آمنة",
+        float_title: "السحب المنزلي",
+        float_sub: "تنقل سريع حسب الموعد",
+        portal_title: "بوابة نتائج المرضى",
+        portal_desc: "اطلعوا على نتائج تحاليلكم وحمّلوها بسرية تامة عبر منصتنا الآمنة المخصصة. لا يتم تخزين أي بيانات طبية على هذا الموقع التعريفي.",
+        portal_btn: "فتح البوابة الآمنة",
+        spec_eyebrow: "الأقسام السريرية",
+        spec_title: "تخصصاتنا في التحاليل الطبية",
+        spec_desc: "تغطية شاملة للتحاليل الروتينية والفحوصات البيولوجية المتخصصة.",
+        spec_count: "تخصصات متوفرة",
+        spec_help_title: "استفسار حول تحليل؟",
+        spec_help_desc: "شروط الصيام، الآجال أو التحضير: تواصلوا مع الاستقبال.",
+        spec_help_cta: "اتصل بنا",
+        why_eyebrow: "التزامنا الطبي",
+        why_title: "لماذا تختارون مخبر غربي؟",
+        why_desc: "تتم معالجة كل عينة وفق بروتوكولات تحليلية دقيقة مع الحرص الدائم على راحة المريض ووضوح المعلومة الطبية.",
+        why_1_t: "الدقة والموثوقية",
+        why_1_d: "مصادقة بيولوجية دقيقة وتتبع كامل لكل عينة.",
+        why_2_t: "نتائج سرية",
+        why_2_d: "دخول مباشر إلى فضائكم الآمن فور جاهزية الملف.",
+        why_3_t: "القرب في البليدة",
+        why_3_d: "موقعنا في حي النعيمي، زبانة مع إمكانية السحب المنزلي.",
+        why_4_t: "تنوع التحاليل",
+        why_4_d: "11 تخصصاً طبياً في منصة واحدة.",
+        home_eyebrow: "خدمة المرضى",
+        home_title: "خدمة السحب المنزلي بالبليدة",
+        home_desc: "للمرضى ذوي الحركة المحدودة، الرضع، أو لراحتكم، يوفر فريقنا خدمة سحب العينات في المنزل وفق شروط التعقيم والنقل الصارمة.",
+        home_li1: "مواعيد صباحية مناسبة لتحاليل الصيام",
+        home_li2: "استلام النتائج عبر الإنترنت أو في المخبر",
+        home_cta: "طلب سحب عينة في المنزل",
+        contact_eyebrow: "معلومات عملية",
+        contact_title: "موقعنا في البليدة",
+        contact_addr_lbl: "العنوان",
+        contact_phone_lbl: "الهاتف",
+        contact_call_btn: "اتصال",
+        footer_sub: "مخبر التحاليل الطبية • زبانة، البليدة",
+        footer_note: "موقع تعريفي للمرضى • الاطلاع على النتائج عبر المنصة الآمنة"
+      },
+      en: {
+        topbar_address: "Cité Naimi N°9, Zabana, Blida",
+        topbar_hours: "Sat – Thu: 07:30 – 18:00",
+        brand_sub: "Medical Analysis Laboratory",
+        nav_home: "Home",
+        nav_services: "Our Services",
+        nav_home_collection: "Home Collection",
+        nav_about: "About Us",
+        nav_contact: "Contact",
+        cta_results_short: "Online Results",
+        hero_badge: "Blida • Clinical Laboratory",
+        hero_title: "Clinical precision dedicated to your health in Blida",
+        hero_desc: "GHERBI LAB welcomes you in Zabana for routine and specialized clinical laboratory testing, offering a calm patient journey, home sample collection, and secure online results access.",
+        hero_cta_results: "Access Online Results",
+        hero_cta_services: "Explore Our Services",
+        stat_specialties: "Laboratory specialties",
+        stat_home_title: "At Home",
+        stat_home_sub: "Sample collection in Blida",
+        stat_portal_title: "24 / 7",
+        stat_portal_sub: "Secure results portal",
+        float_title: "Home Collection",
+        float_sub: "Scheduled visits across Blida",
+        portal_title: "Patient Results Portal",
+        portal_desc: "View and download your laboratory reports confidentially through our dedicated secure platform. No patient medical data is stored on this public website.",
+        portal_btn: "Open Secure Portal",
+        spec_eyebrow: "Clinical Departments",
+        spec_title: "Our Laboratory Specialties",
+        spec_desc: "Structured diagnostic care covering routine health panels and specialized clinical investigations.",
+        spec_count: "specialties available",
+        spec_help_title: "Questions about a test?",
+        spec_help_desc: "Fasting requirements, turnaround times, or preparation: contact our desk.",
+        spec_help_cta: "Contact Us",
+        why_eyebrow: "Clinical Commitment",
+        why_title: "Why choose GHERBI LAB?",
+        why_desc: "Every sample is processed under rigorous analytical protocols with constant attention to patient comfort and clear medical communication.",
+        why_1_t: "Rigor & Reliability",
+        why_1_d: "Careful biological validation and full sample traceability.",
+        why_2_t: "Confidential Results",
+        why_2_d: "Direct access to your secure portal as soon as your report is validated.",
+        why_3_t: "Local Presence in Blida",
+        why_3_d: "Located at Cité Naimi, Zabana, with home collection available.",
+        why_4_t: "Broad Testing Scope",
+        why_4_d: "11 clinical specialties united in one laboratory.",
+        home_eyebrow: "Patient Service",
+        home_title: "Home Sample Collection in Blida",
+        home_desc: "For patients with reduced mobility, infants, recovering patients, or added convenience, our team performs home sample collection under strict hygiene and transport standards.",
+        home_li1: "Morning time slots suited for fasting blood tests",
+        home_li2: "Receive your results online or at the laboratory",
+        home_cta: "Request Home Collection",
+        contact_eyebrow: "Practical Information",
+        contact_title: "Find Us in Blida",
+        contact_addr_lbl: "Address",
+        contact_phone_lbl: "Phone",
+        contact_call_btn: "Call",
+        footer_sub: "Medical Analysis Laboratory • Zabana, Blida",
+        footer_note: "Patient information website • Results accessed via external secure platform"
+      }
+    };
+
+    function setLang(lang) {
+      const dict = translations[lang] || translations.fr;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.querySelectorAll('[data-lang-btn]').forEach(btn => {
+        const active = btn.getAttribute('data-lang-btn') === lang;
+        btn.className = active
+          ? 'px-2.5 py-1 rounded-full font-label text-label-sm bg-light-primary-container text-light-on-primary transition-colors duration-state-change'
+          : 'px-2.5 py-1 rounded-full font-label text-label-sm text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change';
+      });
+    }
+  </script>
+
+
+</body></html>
